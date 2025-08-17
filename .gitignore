@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+venv/
+.ipynb_checkpoints/
+outputs/
+figs/
+*.csv
+*.png
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
